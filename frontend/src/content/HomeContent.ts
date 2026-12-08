@@ -89,14 +89,14 @@ export const homeContent = {
         {
           image: "rec_studies.webp",
           name: "Recreation Studies Langara",
-          url: "https://langara.ca/programs-and-courses/programs/recreation-studies/",
+          url: "https://langara.ca/departments/recreation-studies",
           ariaLabel:
             "Visit Recreation Studies Langara website (opens in new tab)",
         },
         {
           image: "ARC.webp",
           name: "Applied Research Centre Langara",
-          url: "https://students.langara.ca/about-langara/applied-research/index.html",
+          url: "https://langara.ca/applied-research-centre",
           ariaLabel:
             "Visit Applied Research Centre Langara website (opens in new tab)",
         },
@@ -230,14 +230,14 @@ export const homeContent = {
         {
           image: "rec_studies.webp",
           name: "Études en Loisirs Langara",
-          url: "https://langara.ca/programs-and-courses/programs/recreation-studies/",
+          url: "https://langara.ca/departments/recreation-studies",
           ariaLabel:
             "Visiter le site web des Études en Loisirs Langara (s'ouvre dans un nouvel onglet)",
         },
         {
           image: "ARC.webp",
           name: "Centre de Recherche Appliquée Langara",
-          url: "https://students.langara.ca/about-langara/applied-research/index.html",
+          url: "https://langara.ca/applied-research-centre",
           ariaLabel:
             "Visiter le site web du Centre de Recherche Appliquée Langara (s'ouvre dans un nouvel onglet)",
         },
