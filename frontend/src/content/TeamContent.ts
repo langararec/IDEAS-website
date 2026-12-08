@@ -157,6 +157,14 @@ export const teamContent = {
         programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree-co-op",
         linkedin: "https://www.linkedin.com/in/axel-gael-velasquez-castaneda-1a4075323/"
       },
+      {
+        name: "Reyhane Shahir",
+        role: "Junior Research Assistant",
+        program: "Associate of Science in Computer Science",
+        image: "/team/rey.webp",
+        programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree",
+        linkedin: "https://www.linkedin.com/in/rshahir"
+      },
        {
         name: "Micaela Abalos",
         role: "Student Research Assistant",
@@ -205,6 +213,15 @@ export const teamContent = {
         shortDescription: "Avneet is a Bachelor of Business Administration student at Langara who is passionate about community engagement, accessibility, and creating positive recreational experiences. She is committed to supporting research that helps make public recreation more accessible and inclusive for everyone.",
         longDescription: "Avneet is a Bachelor of Business Administration student at Langara who is passionate about community engagement, accessibility, and creating positive recreational experiences. She is committed to supporting research that helps make public recreation more accessible and inclusive for everyone.",
         programLink: "https://langara.ca/programs-courses/business-administration-bba-baccalaureate-degree-co-op"
+      },
+      {
+        name: "Mason Lee",
+        role: "Student Research Assistant",
+        program: "3D Technologies for Film & Games",
+        image: "/team/mason.webp",
+        shortDescription: "Mason is a student at Langara College studying 3D animation and a recent graduate of UBC's Cognitive Systems program. His interests include video editing, animation, reading, and research. He looks forward to supporting the research team’s work to promote greater inclusivity in recreation.",
+        longDescription: "Mason is a student at Langara College studying 3D animation and a recent graduate of UBC's Cognitive Systems program. His interests include video editing, animation, reading, and research. He looks forward to supporting the research team’s work to promote greater inclusivity in recreation.",
+        programLink: "https://langara.ca/programs-courses/3d-technologies-film-games-diploma"
       },
 
     ]
@@ -330,6 +347,14 @@ export const teamContent = {
         programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree-co-op",
         linkedin: "https://www.linkedin.com/in/axel-gael-velasquez-castaneda-1a4075323/"
       },
+      {
+        name: "Reyhane Shahir",
+        role: "Assistante de Recherche Junior",
+        program: "Associé en Sciences Informatiques",
+        image: "/team/rey.webp",
+        programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree",
+        linkedin: "https://www.linkedin.com/in/rshahir"
+      },
        {
         name: "Micaela Abalos",
         role: "Assistante de Recherche Étudiante",
@@ -378,6 +403,15 @@ export const teamContent = {
         shortDescription: "Avneet est étudiante au Baccalauréat en Administration des Affaires au Collège Langara, passionnée par l'engagement communautaire, l'accessibilité et la création d'expériences récréatives positives. Elle s'engage à soutenir la recherche qui contribue à rendre les loisirs publics plus accessibles et inclusifs pour tous.",
         longDescription: "Avneet est étudiante au Baccalauréat en Administration des Affaires au Collège Langara, passionnée par l'engagement communautaire, l'accessibilité et la création d'expériences récréatives positives. Elle s'engage à soutenir la recherche qui contribue à rendre les loisirs publics plus accessibles et inclusifs pour tous.",
         programLink: "https://langara.ca/programs-courses/business-administration-bba-baccalaureate-degree-co-op"
+      },
+      {
+        name: "Mason Lee",
+        role: "Assistant de Recherche Étudiant",
+        program: "Diplôme en Technologies 3D pour le Cinéma et les Jeux",
+        image: "/team/mason.webp",
+        shortDescription: "Mason est étudiant au Collège Langara en animation 3D et récemment diplômé du programme Cognitive Systems de UBC. Ses intérêts incluent le montage vidéo, l'animation, la lecture et la recherche. Il a hâte de soutenir le travail de l'équipe de recherche visant à rendre les loisirs plus inclusifs.",
+        longDescription: "Mason est étudiant au Collège Langara en animation 3D et récemment diplômé du programme Cognitive Systems de UBC. Ses intérêts incluent le montage vidéo, l'animation, la lecture et la recherche. Il a hâte de soutenir le travail de l'équipe de recherche visant à rendre les loisirs plus inclusifs.",
+        programLink: "https://langara.ca/programs-courses/3d-technologies-film-games-diploma"
       }
     ]
   }
