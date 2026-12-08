@@ -28,7 +28,7 @@ export const teamContent = {
         },
         shortDescription: "Yue-Ching Cheng is the Chair of Recreation Studies, innovating pedagogy and specializing in recreation management, community services, and policy development.",
         longDescription: "Yue-Ching Cheng is the Department Chair of the Recreation Studies Department. He teaches in both the Bachelor of Recreation Management Program and the Recreation Leadership Diploma Program, pioneering new teaching pedagogy at the College through Virtual Exchange projects with Penn State University, and Hyflex learning. He has also previously held teaching positions in the Department of Geography & Geology, and Langara College's Centre for Intercultural Engagement (EDI Office). \n\n" +
-            "He has a strong and diverse background in recreation and community services, with experience in both public and private sector organizations and governments. He has worked with non-profit sport organizations in swimming and triathlon. He has a diverse background in recreation delivery and community services, ranging from aquatic services to seniors services. Prior to joining Langara, he worked for a municipality overseeing the operations of aquatic and fitness facilities His areas of expertise within recreation management are in project management, facilities & operations, and policy development. ",
+            "He has a strong and diverse background in recreation and community services, with experience in both public and private sector organizations and governments. He has worked with non-profit sport organizations in swimming and triathlon. He has a diverse background in recreation delivery and community services, ranging from aquatic services to seniors services. Prior to joining Langara, he worked for a municipality overseeing the operations of aquatic and fitness facilities. His areas of expertise within recreation management are in project management, facilities & operations, and policy development. ",
         linkedin: "https://www.linkedin.com/in/yccheng/",
       },
       {
@@ -68,9 +68,9 @@ export const teamContent = {
         role: "Principal Researcher",
         image: "/team/emma.webp",
         shortDescription: "Emma is an educator and leader dedicated to global leadership, intercultural communication, and creating inclusive, joyful learning environments centered on empathy and justice.",
-        longDescription: "Emma is an experienced educator and leader with a passion for global leadership, systems thinking, intercultural  communication, epistemic justice, and decolonization. She hold a Masters in Global Leadership and have taught courses in leadership, recreation, and intercultural competencies. Emma is committed to empowering individuals and organizations to create positive change in the world. \n\n" +
-            "Her approach to problem-solving and decision-making is informed by her experience as an emergent strategist and pleasure activist. She strive to  create learning environments that prioritize joy, pleasure, and  well-being, while also considering the complex interactions between people, processes, and structures. She is committed to creating a more just, equitable, and joyful world, and she believe that love is a fundamental component of creating positive change. \n\n" +
-            "As an educator, researcher, and leader, she center love as a methodology in all that she do. She believe that by approaching her work with a deep sense of empathy, care, and compassion for her students, colleagues, and research participants, she can create spaces and experiences that honor and celebrate their shared humanity. Love allows her to hold space for  difference, engage in difficult conversations, and build meaningful  relationships with those around her. By centering love in her methodology, she is able to engage in reflexive and critical analysis that  acknowledges the multiple, complex layers of power and identity that  shape our experiences.",
+        longDescription: "Emma is an experienced educator and leader with a passion for global leadership, systems thinking, intercultural  communication, epistemic justice, and decolonization. She holds a Masters in Global Leadership and has taught courses in leadership, recreation, and intercultural competencies. Emma is committed to empowering individuals and organizations to create positive change in the world. \n\n" +
+            "Her approach to problem-solving and decision-making is informed by her experience as an emergent strategist and pleasure activist. She strives to  create learning environments that prioritize joy, pleasure, and  well-being, while also considering the complex interactions between people, processes, and structures. She is committed to creating a more just, equitable, and joyful world, and she believes that love is a fundamental component of creating positive change. \n\n" +
+            "As an educator, researcher, and leader, she centers love as a methodology in all that she does. She believes that by approaching her work with a deep sense of empathy, care, and compassion for her students, colleagues, and research participants, she can create spaces and experiences that honor and celebrate their shared humanity. Love allows her to hold space for  difference, engage in difficult conversations, and build meaningful  relationships with those around her. By centering love in her methodology, she is able to engage in reflexive and critical analysis that  acknowledges the multiple, complex layers of power and identity that  shape our experiences.",
         linkedin: "https://www.linkedin.com/in/emmalene-courtney/",
       },
       {
@@ -79,8 +79,8 @@ export const teamContent = {
         program: "Department of Social Services",
         image: "/team/keith.webp",
         shortDescription: "Keith Dormond is a Social Services instructor and researcher specializing in anti-oppressive practices and violence risk assessment.",
-        longDescription: "Keith Dormond is an Instructor in the Department of Social Services at Langara College and teaches in the Social Service Worker Certificate and Diploma programs, as well as the Gerontology Diploma program. He has also instructed Criminology courses at Douglas College, The University of Fraser Valley, and Langara College.  Keith holds a PhD in Educational Studies from the University of British Columbia along with a Master degree of social work. His research interests include violence against women and men that is motivated by honour and shame (honour-related violence and oppression), anti-oppressive practice, and violence risk assessment and management. \n\n" +
-            "He is currently a qualitative evaluator for research project at Langara entitled, 'Innovating Virtual Reality in Inclusive and Anti-biased Early Learning Child Care Training.' Prior to entering academia, he worked a police officer in Vancouver for over 24 years and community organizer in Toronto and Vancouver.  As a police detective, he was assigned to units including domestic violence, mental health, and recruiting.  He practices, teaches and researches through an anti-racism and anti-oppressive framework.",
+        longDescription: "Keith Dormond is an Instructor in the Department of Social Services at Langara College and teaches in the Social Service Worker Certificate and Diploma programs, as well as the Gerontology Diploma program. He has also instructed Criminology courses at Douglas College, The University of Fraser Valley, and Langara College.  Keith holds a PhD in Educational Studies from the University of British Columbia along with a Master of Social Work. His research interests include violence against women and men that is motivated by honour and shame (honour-related violence and oppression), anti-oppressive practice, and violence risk assessment and management. \n\n" +
+            "He is currently a qualitative evaluator for a research project at Langara entitled, 'Innovating Virtual Reality in Inclusive and Anti-biased Early Learning Child Care Training.' Prior to entering academia, he worked as a police officer in Vancouver for over 24 years and community organizer in Toronto and Vancouver.  As a police detective, he was assigned to units including domestic violence, mental health, and recruiting.  He practices, teaches and researches through an anti-racism and anti-oppressive framework.",
         programLink: "https://langara.ca/programs-courses/social-service-worker-certificate-we"
       },
       {
@@ -122,10 +122,8 @@ export const teamContent = {
         program: "Bachelor of Recreation Management",
         image: "/team/timothy.webp",
         shortDescription: "Timothy is a Recreation Program Assistant dedicated to enhancing community well-being through inclusive recreational experiences and events.",
-        longDescription: "Born and raised in Matsqui, British Columbia (also known as Abbotsford), Timothy Elias is grateful to live and work on the unceded traditional territory of the Musqueam, Squamish, and Tsleil-Waututh Nations. Currently studying in the Bachelor of Recreation Management program at Langara College, Timothy is passionate about creating positive recreational experiences for individuals and communities." +
-            "" +
-            "In his current role as a Program Assistant with the City of Vancouver's Board of Parks and Recreation, he supports municipal recreation initiatives and special events while further developing his knowledge in the field. Prior to his studies at Langara, Timothy earned a Bachelor of Business Administration (BA) and gained valuable experience working in alpine activities and the bicycle industry." +
-            "" +
+        longDescription: "Born and raised in Matsqui, British Columbia (also known as Abbotsford), Timothy Elias is grateful to live and work on the unceded traditional territory of the Musqueam, Squamish, and Tsleil-Waututh Nations. Currently studying in the Bachelor of Recreation Management program at Langara College, Timothy is passionate about creating positive recreational experiences for individuals and communities.\n\n" +
+            "In his current role as a Program Assistant with the City of Vancouver's Board of Parks and Recreation, he supports municipal recreation initiatives and special events while further developing his knowledge in the field. Prior to his studies at Langara, Timothy earned a Bachelor of Business Administration (BA) and gained valuable experience working in alpine activities and the bicycle industry.\n\n" +
             "With a strong belief in the power of recreation to foster well-being, Timothy envisions a future where he can help create peaceful, thriving environments through balanced contributions to both individual health and community engagement.",
         programLink: "https://langara.ca/programs-courses/recreation-management-baccalaureate-degree-we",
         linkedin: "https://www.linkedin.com/in/tj-elias/"
@@ -135,8 +133,8 @@ export const teamContent = {
         role: "Junior Research Assistant",
         program: "Post-Degree Diploma Applied Planning",
         image: "/team/fraser.webp",
-        shortDescription: "Fraser is an Urban Geographer, advances sustainable development through research and collaboration, tackling social, environmental, and economic challenges.",
-        longDescription: "Fraser is an Urban Geographer, advances sustainable development through research and collaboration, tackling social, environmental, and economic challenges.",
+        shortDescription: "Fraser is an Urban Geographer who advances sustainable development through research and collaboration, tackling social, environmental, and economic challenges.",
+        longDescription: "Fraser is an Urban Geographer who advances sustainable development through research and collaboration, tackling social, environmental, and economic challenges.",
         programLink: "https://langara.ca/programs-courses/applied-planning-post-degree-diploma-we",
         linkedin: "https://www.linkedin.com/in/fraser-cameron-6a833b172/"
       },
@@ -156,7 +154,7 @@ export const teamContent = {
         longDescription: "Axel Velasquez recently graduated with an Associate's Degree in Computer Science from Langara College. He has hands-on experience in software development, creating engaging user experiences for both complex and simple products. Axel enjoys new challenges and embraces working with the latest technology to provide the best possible results.\n" +
             "\n" +
             "He is passionate about working with non-profits and connecting with the community, both through his work and his daily walks around the city. Axel enjoys discovering new places and meeting new people; if there's a beautiful park or a quiet library nearby, you just might find him there.\n",
-        programLink: "https://langara.ca/programs-courses/marketing-management-post-degree-diploma-post-degree-diploma-we",
+        programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree-co-op",
         linkedin: "https://www.linkedin.com/in/axel-gael-velasquez-castaneda-1a4075323/"
       },
        {
@@ -297,10 +295,8 @@ export const teamContent = {
         program: "Baccalauréat en Gestion des Loisirs",
         image: "/team/timothy.webp",
         shortDescription: "Timothy est un Assistant de Programme de Loisirs dédié à améliorer le bien-être communautaire par des expériences récréatives inclusives et des événements.",
-        longDescription: "Né et élevé à Matsqui, Colombie-Britannique (aussi connu sous le nom d'Abbotsford), Timothy Elias est reconnaissant de vivre et travailler sur le territoire traditionnel non cédé des Nations Musqueam, Squamish et Tsleil-Waututh. Étudiant actuellement dans le programme de Baccalauréat en Gestion des Loisirs au Collège Langara, Timothy est passionné de créer des expériences récréatives positives pour les individus et communautés." +
-            "" +
-            "Dans son rôle actuel d'Assistant de Programme avec le Conseil des Parcs et Loisirs de la Ville de Vancouver, il soutient les initiatives de loisirs municipaux et les événements spéciaux tout en développant davantage ses connaissances dans le domaine. Avant ses études à Langara, Timothy a obtenu un Baccalauréat en Administration des Affaires (BA) et a acquis une expérience précieuse travaillant dans les activités alpines et l'industrie du vélo." +
-            "" +
+        longDescription: "Né et élevé à Matsqui, Colombie-Britannique (aussi connu sous le nom d'Abbotsford), Timothy Elias est reconnaissant de vivre et travailler sur le territoire traditionnel non cédé des Nations Musqueam, Squamish et Tsleil-Waututh. Étudiant actuellement dans le programme de Baccalauréat en Gestion des Loisirs au Collège Langara, Timothy est passionné de créer des expériences récréatives positives pour les individus et communautés.\n\n" +
+            "Dans son rôle actuel d'Assistant de Programme avec le Conseil des Parcs et Loisirs de la Ville de Vancouver, il soutient les initiatives de loisirs municipaux et les événements spéciaux tout en développant davantage ses connaissances dans le domaine. Avant ses études à Langara, Timothy a obtenu un Baccalauréat en Administration des Affaires (BA) et a acquis une expérience précieuse travaillant dans les activités alpines et l'industrie du vélo.\n\n" +
             "Avec une forte croyance au pouvoir des loisirs pour favoriser le bien-être, Timothy envisage un avenir où il peut aider à créer des environnements paisibles et prospères par des contributions équilibrées à la fois à la santé individuelle et à l'engagement communautaire.",
         programLink: "https://langara.ca/programs-courses/recreation-management-baccalaureate-degree-we",
         linkedin: "https://www.linkedin.com/in/tj-elias/"
@@ -310,8 +306,8 @@ export const teamContent = {
         role: "Assistant de Recherche Junior",
         program: "Diplôme Post-Diplôme en Planification Appliquée",
         image: "/team/fraser.webp",
-        shortDescription: "Fraser est un Géographe Urbain, fait progresser le développement durable par la recherche et la collaboration, s'attaquant aux défis sociaux, environnementaux et économiques.",
-        longDescription: "Fraser est un Géographe Urbain, fait progresser le développement durable par la recherche et la collaboration, s'attaquant aux défis sociaux, environnementaux et économiques.",
+        shortDescription: "Fraser est un Géographe Urbain qui fait progresser le développement durable par la recherche et la collaboration, s'attaquant aux défis sociaux, environnementaux et économiques.",
+        longDescription: "Fraser est un Géographe Urbain qui fait progresser le développement durable par la recherche et la collaboration, s'attaquant aux défis sociaux, environnementaux et économiques.",
         programLink: "https://langara.ca/programs-courses/applied-planning-post-degree-diploma-we",
         linkedin: "https://www.linkedin.com/in/fraser-cameron-6a833b172/"
       },
