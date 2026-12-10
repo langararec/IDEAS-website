@@ -13,7 +13,7 @@ export const posterLanguages = [
 ] as const;
 
 export const posterBytes: Record<City, Record<(typeof posterLanguages)[number]["id"], number>> = {
-    burnaby: { en: 459958, zh: 859789, ti: 521154, pa: 487854, ko: 666957, fa: 471687, uk: 504360 },
+    burnaby: { en: 459958, zh: 859789, ti: 521154, pa: 487854, ko: 666957, fa: 478917, uk: 504360 },
     courtenay: { en: 427849, zh: 852333, ti: 476830, pa: 453500, ko: 655640, fa: 427055, uk: 472931 },
 };
 
