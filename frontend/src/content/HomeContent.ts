@@ -37,7 +37,7 @@ export const homeContent = {
         {
           image: "city_of_burnaby.webp",
           name: "City of Burnaby",
-          url: "https://www.burnaby.ca/",
+          url: "https://www.burnaby.ca/recreation-and-arts",
           ariaLabel: "Visit City of Burnaby website (opens in new tab)",
         },
         {
@@ -103,7 +103,7 @@ export const homeContent = {
         {
           image: "edi_langara.webp",
           name: "Office of Equity, Diversity and Inclusion Langara",
-          url: "https://students.langara.ca/about-langara/edi/",
+          url: "https://langara.ca/student-services/student-support/equity-diversity-and-inclusion",
           ariaLabel:
             "Visit Office of Equity, Diversity and Inclusion Langara website (opens in new tab)",
         },
@@ -174,7 +174,7 @@ export const homeContent = {
         {
           image: "city_of_burnaby.webp",
           name: "Ville de Burnaby",
-          url: "https://www.burnaby.ca/",
+          url: "https://www.burnaby.ca/recreation-and-arts",
           ariaLabel:
             "Visiter le site web de la Ville de Burnaby (s'ouvre dans un nouvel onglet)",
         },
@@ -244,7 +244,7 @@ export const homeContent = {
         {
           image: "edi_langara.webp",
           name: "Bureau d'Équité, Diversité et Inclusion Langara",
-          url: "https://students.langara.ca/about-langara/edi/",
+          url: "https://langara.ca/student-services/student-support/equity-diversity-and-inclusion",
           ariaLabel:
             "Visiter le site web du Bureau d'Équité, Diversité et Inclusion Langara (s'ouvre dans un nouvel onglet)",
         },

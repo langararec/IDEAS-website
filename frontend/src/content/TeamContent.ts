@@ -92,7 +92,7 @@ export const teamContent = {
         longDescription: "Carolyn Wing MEd has been a faculty member in Langara College's Early Childhood Education program since 1997 and also holds a position in the college's Office of Equity, Diversity and Inclusion. \n\n" +
             "She has completed the Certificate in Intercultural Studies from UBC and is a Qualified Administrator for the Intercultural Development Inventory (IDI). As an early childhood educator (ECE) and special educator, Carolyn's work has always revolved in the intercultural, equity, diversity and inclusion space. \n\n" +
             "Carolyn is past vice president with SIETAR BC: The Society for Intercultural Education and Training and Research, BC Chapter. Currently, Carolyn is the principal investigator conducting a full time research project entitled:  Innovating Virtual Reality in Inclusive and Anti-biased Early Learning Child Care Training.",
-        programLink: "https://students.langara.ca/about-langara/edi/"
+        programLink: "https://langara.ca/student-services/student-support/equity-diversity-and-inclusion"
       },
       {
         name: "Jennifer Mallari",
@@ -284,7 +284,7 @@ export const teamContent = {
         longDescription: "Carolyn Wing MEd est membre du corps professoral du programme d'Éducation de la petite enfance du Collège Langara depuis 1997 et occupe également un poste au Bureau d'Équité, Diversité et Inclusion du collège. \n\n" +
             "Elle a complété le Certificat en Études Interculturelles de UBC et est une Administratrice Qualifiée pour l'Inventaire de Développement Interculturel (IDI). En tant qu'éducatrice de la petite enfance (EPE) et éducatrice spécialisée, le travail de Carolyn a toujours évolué dans l'espace interculturel, d'équité, diversité et inclusion. \n\n" +
             "Carolyn est ancienne vice-présidente de SIETAR BC : La Société pour l'Éducation et Formation Interculturelle et Recherche, Chapitre BC. Actuellement, Carolyn est l'investigatrice principale menant un projet de recherche à temps plein intitulé : Innover la Réalité Virtuelle dans la Formation Inclusive et Anti-biaisée de Garde d'Enfants d'Apprentissage Précoce.",
-        programLink: "https://students.langara.ca/about-langara/edi/"
+        programLink: "https://langara.ca/student-services/student-support/equity-diversity-and-inclusion"
       },
       {
         name: "Jennifer Mallari",
