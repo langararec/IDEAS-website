@@ -3,6 +3,7 @@ import Hero from "./Hero";
 import Partners from "./Partners";
 import Mission from "./Mission";
 import MissionStatement from "./MissionStatement";
+import Framework from "./Framework";
 
 const Home: React.FC = () => {
 
@@ -17,6 +18,9 @@ const Home: React.FC = () => {
 
             {/* Mission */}
             <Mission />
+
+            {/* Framework */}
+            <Framework />
 
             {/* Partners Section */}
             <Partners />

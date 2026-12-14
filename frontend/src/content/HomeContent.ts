@@ -22,6 +22,15 @@ export const homeContent = {
       learnMoreButton: "Learn More",
       learnMoreAriaLabel: "Learn more about the project",
     },
+    framework: {
+      title: "Our Framework",
+      pillars: "BELONGING • DIGNITY • JUSTICE • JOY (BDJJ)",
+      citation: "(Davis, 2021)",
+      supportingPillars:
+        "Accessibility, Availability, Acceptability, Agency, Adequacy (5As)",
+      imageAlt:
+        "Diagram of the BDJJ framework with Joy at the centre, surrounded by Belonging, Dignity and Justice, and the 5As: Accessibility, Availability, Acceptability, Agency and Adequacy",
+    },
     mission: {
       title: "Our Mission",
       description:
@@ -158,6 +167,15 @@ export const homeContent = {
         "Notre projet se consacre à répondre aux besoins diversifiés de tous les membres de la communauté, y compris ceux ayant des identités intersectionnelles. Nous visons à créer un modèle de loisirs publics inclusifs qui peut inspirer le changement à travers le Canada.",
       learnMoreButton: "En Savoir Plus",
       learnMoreAriaLabel: "En savoir plus sur le projet",
+    },
+    framework: {
+      title: "Notre Cadre",
+      pillars: "APPARTENANCE • DIGNITÉ • JUSTICE • JOIE (ADJJ)",
+      citation: "(Davis, 2021)",
+      supportingPillars:
+        "Accessibilité, Disponibilité, Acceptabilité, Agentivité, Adéquation (5A)",
+      imageAlt:
+        "Diagramme du cadre ADJJ avec la Joie au centre, entourée de l'Appartenance, de la Dignité et de la Justice, ainsi que des 5A : accessibilité, disponibilité, acceptabilité, agentivité et adéquation",
     },
     mission: {
       title: "Notre Mission",
