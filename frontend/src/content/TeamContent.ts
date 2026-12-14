@@ -162,6 +162,8 @@ export const teamContent = {
         role: "Junior Research Assistant",
         program: "Associate of Science in Computer Science",
         image: "/team/rey.webp",
+        shortDescription: "Reyhaneh's work brings together technology, research, and community inclusion. A recent Computer Science graduate from Langara College, she has built collaborative, multilingual digital spaces.",
+        longDescription: "Reyhaneh's work brings together technology, research, and community inclusion. A recent Computer Science graduate from Langara College, she has built collaborative, multilingual digital spaces. Through her research and team photography for local sports clubs, she has connected with the local recreation community. Having navigated unfamiliar systems herself, she focuses on making recreation easier to find and more welcoming. Outside of work, you'll find her at the gym, the library, or making art.",
         programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree",
         linkedin: "https://www.linkedin.com/in/rshahir"
       },
@@ -352,6 +354,8 @@ export const teamContent = {
         role: "Assistante de Recherche Junior",
         program: "Associé en Sciences Informatiques",
         image: "/team/rey.webp",
+        shortDescription: "Le travail de Reyhaneh réunit technologie, recherche et inclusion communautaire. Récemment diplômée en informatique du Collège Langara, elle a créé des espaces numériques collaboratifs et multilingues.",
+        longDescription: "Le travail de Reyhaneh réunit technologie, recherche et inclusion communautaire. Récemment diplômée en informatique du Collège Langara, elle a créé des espaces numériques collaboratifs et multilingues. Grâce à ses recherches et à son travail de photographe d'équipe pour des clubs sportifs locaux, elle a tissé des liens avec la communauté récréative locale. Ayant elle-même appris à s'orienter dans des systèmes qui lui étaient inconnus, elle s'attache à rendre les loisirs plus faciles à trouver et plus accueillants. En dehors du travail, on la retrouve à la salle de sport, à la bibliothèque ou en train de faire de l'art.",
         programLink: "https://langara.ca/programs-courses/computer-science-associate-science-degree",
         linkedin: "https://www.linkedin.com/in/rshahir"
       },
